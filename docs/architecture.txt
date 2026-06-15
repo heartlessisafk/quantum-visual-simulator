@@ -1,0 +1,2 @@
+Core Pipeline Layout:
+User UI Interactivity -> Local Real-time Matrix Fallback Math Engine -> FastAPI Gateway Port -> Quantum Registers via Qiskit SDK Execution API Layer.
